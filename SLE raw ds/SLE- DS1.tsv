@@ -1,4 +1,4 @@
-GeneID	padj	pvalue	lfcSE	stat	log2FoldChange	baseMean	Symbol	Description
+GeneID	padj	pvalue	lfcSE	stat	log2FoldChange	baseMean	Gene.symbol	Description
 4549	6.30e-40	3.85e-44	0.1882	13.9356285	2.62	5223	RNR1	s-rRNA
 5610	1.63e-27	1.99e-31	0.154	11.6622967	1.80	2135.61	EIF2AK2	eukaryotic translation initiation factor 2 alpha kinase 2
 6672	4.98e-27	9.12e-31	0.0758	11.5318174	8.74e-01	3399.72	SP100	SP100 nuclear antigen
