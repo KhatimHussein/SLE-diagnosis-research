@@ -1,0 +1,4 @@
+sep=,
+"Input","Match type","Approved symbol","Approved name","HGNC ID","Location"
+"MMP28","Approved symbol","MMP28","matrix metallopeptidase 28","HGNC:14366","17q12"
+"CD248","Approved symbol","CD248","CD248 molecule","HGNC:18219","11q13.2"

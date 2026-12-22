@@ -1,0 +1,12 @@
+sep=,
+"Input","Match type","Approved symbol","Approved name","HGNC ID","Location"
+"LY96","Approved symbol","LY96","lymphocyte antigen 96","HGNC:17156","8q21.11"
+"RPL22L1","Approved symbol","RPL22L1","ribosomal protein L22 like 1","HGNC:27610","3q26.2"
+"POLR2K","Approved symbol","POLR2K","RNA polymerase II, I and III subunit K","HGNC:9198","8q22.2"
+"BCL2A1","Approved symbol","BCL2A1","BCL2 related protein A1","HGNC:991","15q25.1"
+"RSL24D1","Approved symbol","RSL24D1","ribosomal L24 domain containing 1","HGNC:18479","15q21.3"
+"RPS7","Approved symbol","RPS7","ribosomal protein S7","HGNC:10440","2p25.3"
+"COX7B","Approved symbol","COX7B","cytochrome c oxidase subunit 7B","HGNC:2291","Xq21.1"
+"COMMD6","Approved symbol","COMMD6","COMM domain containing 6","HGNC:24015","13q22.2"
+"RPL31","Approved symbol","RPL31","ribosomal protein L31","HGNC:10334","2q11.2"
+"S100P","Approved symbol","S100P","S100 calcium binding protein P","HGNC:10504","4p16.1"

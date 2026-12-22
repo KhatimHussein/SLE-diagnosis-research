@@ -1,0 +1,13 @@
+sep=,
+"Input","Match type","Approved symbol","Approved name","HGNC ID","Location"
+"RNASE2","Approved symbol","RNASE2","ribonuclease A family member 2","HGNC:10045","14q11.2"
+"S100A8","Approved symbol","S100A8","S100 calcium binding protein A8","HGNC:10498","1q21.3"
+"ORM1","Approved symbol","ORM1","orosomucoid 1","HGNC:8498","9q32"
+"CAMP","Approved symbol","CAMP","cathelicidin antimicrobial peptide","HGNC:1472","3p21.31"
+"CAMP","Alias symbol","CHAMP1","chromosome alignment maintaining phosphoprotein 1","HGNC:20311","13q34"
+"LY96","Approved symbol","LY96","lymphocyte antigen 96","HGNC:17156","8q21.11"
+"TMA7","Approved symbol","TMA7","translation machinery associated 7 homolog","HGNC:26932","3p21.31"
+"S100P","Approved symbol","S100P","S100 calcium binding protein P","HGNC:10504","4p16.1"
+"PFDN5","Approved symbol","PFDN5","prefoldin subunit 5","HGNC:8869","12q13.13"
+"RPL31","Approved symbol","RPL31","ribosomal protein L31","HGNC:10334","2q11.2"
+"COMMD6","Approved symbol","COMMD6","COMM domain containing 6","HGNC:24015","13q22.2"

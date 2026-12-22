@@ -1,0 +1,11 @@
+sep=,
+"Input","Match type","Approved symbol","Approved name","HGNC ID","Location"
+"TRDV2","Approved symbol","TRDV2","T cell receptor delta variable 2","HGNC:12263","14q11.2"
+"TRGV9","Approved symbol","TRGV9","T cell receptor gamma variable 9","HGNC:12295","7p14.1"
+"SLC4A10","Approved symbol","SLC4A10","solute carrier family 4 member 10","HGNC:13811","2q24.2"
+"PRSS30P","Approved symbol","PRSS30P","serine protease 30, pseudogene","HGNC:28753","16p13.3"
+"LTK","Approved symbol","LTK","leukocyte receptor tyrosine kinase","HGNC:6721","15q15.1"
+"LOC105375754","Unmatched","","","",""
+"HLA-DQA2","Approved symbol","HLA-DQA2","major histocompatibility complex, class II, DQ alpha 2","HGNC:4943","6p21.32"
+"LOC105377782","Unmatched","","","",""
+"MDGA1","Approved symbol","MDGA1","MAM domain containing glycosylphosphatidylinositol anchor 1","HGNC:19267","6p21.2"

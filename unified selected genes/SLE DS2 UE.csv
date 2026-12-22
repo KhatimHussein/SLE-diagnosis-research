@@ -1,0 +1,5 @@
+sep=,
+"Input","Match type","Approved symbol","Approved name","HGNC ID","Location"
+"ID3","Approved symbol","ID3","inhibitor of DNA binding 3","HGNC:5362","1p36.12"
+"CXCR5","Approved symbol","CXCR5","C-X-C motif chemokine receptor 5","HGNC:1060","11q23.3"
+"CD79A","Approved symbol","CD79A","CD79a molecule","HGNC:1698","19q13.2"
